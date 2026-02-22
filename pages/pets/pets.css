@@ -1,0 +1,532 @@
+        * {
+          margin: 0;
+          padding: 0;
+          -webkit-box-sizing: border-box;
+          -moz-box-sizing: border-box;
+          -moz-box-sizing: border-box;
+          box-sizing: border-box;
+        }
+        
+        a {
+          color: inherit;
+          text-decoration: none;
+        }
+        
+        .our-pets {
+          margin: 0 auto;
+        }
+        
+        .header-container {
+          position: sticky;
+          top: 0;
+          display: flex;
+          margin: 0 auto;
+          padding: 30px 40px 0px 40px;
+          background: #ffffff
+        }
+        
+        @media (width: 768px) {
+          .header-container {
+            padding: 30px 30px 0px 30px;
+          }
+        }
+        
+        .header {
+          margin: 0 auto;
+          max-width: 1280px;
+          position: sticky;
+          top: 0;
+          display: flex;
+          width: 100%;
+          justify-content: space-between;
+        }
+        
+        .logo {
+          display: flex;
+          flex-direction: column;
+        }
+        
+        .logo__title_h1 {
+          margin: 0 auto;
+          color: #545454;
+          font-family: Georgia, sans-serif;
+          font-size: 32px;
+          line-height: 110%;
+          letter-spacing: 0.06em;
+          font-weight: 400;
+        }
+        
+        .logo__subtitle {
+          margin: 10px 0px 30px 4px;
+          color: #292929;
+          font-family: Arial, sans-serif;
+          font-size: 13px;
+          line-height: 15px;
+          letter-spacing: 0.1em;
+        }
+        
+        .menu {
+          width: 443px;
+          justify-content: space-between;
+          margin-top: 16px;
+        }
+        
+        .list {
+          display: flex;
+          width: 100%;
+          justify-content: space-between;
+          list-style-type: none;
+        }
+        
+        .list__link {
+          color: #292929;
+          font-family: Arial, sans-serif;
+          font-size: 15px;
+          line-height: 160%;
+        }
+        
+        .list__link_active {
+          padding-bottom: 4px;
+          border-bottom: solid 3px #F1CDB3;
+        }
+        
+        .list__link_disabled {
+          color: #545454;
+          ;
+        }
+        
+        .list__item :hover {
+          color: #F1CDB3;
+        }
+        
+        .burger {
+          display: none;
+        }
+        
+        .pets {
+          margin: 0 auto;
+          background: #F6F6F6;
+        }
+        
+        .pets-content {
+          max-width: 1280px;
+          margin: 0 auto;
+          display: grid;
+          grid-area: auto;
+          grid-row-end: span 2;
+          grid-column: 3 / span 2;
+          flex-direction: column;
+          align-items: center;
+        }
+        
+        .pets-content-heading {
+          margin: 0 auto;
+          padding-top: 79px;
+          font-family: Georgia, sans-serif;
+          font-size: 35px;
+          line-height: 130%;
+          display: flex;
+          text-align: center;
+          letter-spacing: 0.06em;
+          color: #545454;
+        }
+        
+        .cards-container {
+          margin: 60px 40px;
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: space-between;
+        }
+        
+        @media (width: 768px) {
+          .cards-container {
+            margin: 30px 94px 10px 94px;
+          }
+        }
+        
+        .pets--content-animals {
+          text-align: center;
+          justify-content: center;
+          border-radius: 9px;
+        }
+        
+        .pets--content-animals:hover {
+          background: #FAFAFA;
+          cursor: pointer;
+        }
+        
+        .pets--content-animals:hover .pets--content-animals-button {
+          background-color: #FDDCC4;
+          cursor: pointer;
+        }
+        
+        .pets--content-animals-p {
+          color: #545454;
+          margin-top: 26px;
+          padding-left: 4px;
+          font-family: Georgia, sans-serif;
+          font-size: 20px;
+          line-height: 23px;
+          letter-spacing: 0.095rem;
+        }
+        
+        .pets--content-animals-button {
+          color: #292929;
+          font-family: Georgia, sans-serif;
+          margin: 30px 0px 30px 41.5px;
+          padding: 13px 45px;
+          font-size: 17px;
+          line-height: 130%;
+          letter-spacing: 0.034rem;
+          width: 187px;
+          border-radius: 100px;
+          border: solid;
+          border-color: #F1CDB3;
+          border-width: 2px;
+        }
+        
+        @media (width: 768px) {
+          .pets--content-animals-button {
+            margin-bottom: 60px;
+          }
+        }
+        
+        .frst-string {
+          margin-top: 30px;
+        }
+        
+        @media (width: 768px) {
+          .hidden-tablet {
+            display: none;
+          }
+          .frst-string {
+            margin-top: 0px;
+          }
+        }
+        
+        @media (width: 320px) {
+          .hidden {
+            display: none;
+          }
+          .hidden-tablet {
+            display: none;
+          }
+          .pets--content-animals {
+            margin-bottom: 30px;
+          }
+        }
+        
+        .navigation {
+          display: flex;
+          justify-content: center;
+        }
+        
+        @media (width: 768px) {
+          .navigation {
+            max-height: 128px;
+          }
+        }
+        
+        .navigation-button {
+          width: 52px;
+          margin: 0px 10px 100px 10px;
+          border: 2px solid #F1CDB3;
+          border-radius: 100px;
+        }
+        
+        .navigation-button:hover {
+          background: #FDDCC4;
+          border: 2px solid #FDDCC4;
+          border-radius: 100px;
+        }
+        
+        .navigation-button:active {
+          background-color: inherit;
+        }
+        
+        .navigation-button:focus {
+          outline: none;
+        }
+        
+        .navigation-button-disabled {
+          width: 52px;
+          border: 2px solid;
+          border-radius: 100px;
+          margin: 0px 10px;
+        }
+        
+        .navigation-button-active {
+          width: 52px;
+          margin: 0px 10px 100px 10px;
+          border: 2px solid #F1CDB3;
+          border-radius: 100px;
+          background: #F1CDB3;
+        }
+        /* .navigation-button-active:hover {
+            background: #FDDCC4;
+            border: 2px solid #FDDCC4;
+            border-radius: 100px;
+        }
+        
+        .navigation-button-active:active {
+            background-color: inherit;
+        }
+        
+        .navigation-button-active:focus {
+            outline: none;
+        } */
+        
+        .navigation-p {
+          font-family: Georgia, sans-serif;
+          font-size: 20px;
+          line-height: 115%;
+          letter-spacing: 0.06em;
+        }
+        
+        .double-arrow {
+          margin: 12px 9px 13px 10px;
+        }
+        
+        .arrow {
+          margin: 12px 16px 13px 17px;
+        }
+        
+        .number {
+          margin: 12px 19px 13px 19px;
+        }
+        
+        .footer {
+          background: url(/assets/icons/noise_transparent@2x.png), radial-gradient(110.67% 538.64% at 5.73% 50%, #513D2F 0%, #1A1A1C 100%), #211F20;
+          margin: 0 auto;
+        }
+        
+        .footer-content {
+          display: flex;
+          margin: 0 auto;
+          padding: 0px 40px;
+          max-width: 1280px;
+          justify-content: space-between;
+          flex-wrap: wrap;
+        }
+        
+        @media (width: 768px) {
+          .footer-content {
+            padding: 0 37px;
+          }
+          .footer-content-contacts {
+            margin-top: -27px;
+          }
+          .footer-content-location {
+            margin-top: -27px;
+          }
+        }
+        
+        .footer-content-contacts-p {
+          max-width: 280px;
+          color: #ffffff;
+          font-family: Georgia, sans-serif;
+          font-size: 35px;
+          line-height: 130%;
+          letter-spacing: 0.06em;
+          margin-top: 57px;
+        }
+        
+        .footer-content-contacts-mail {
+          margin-top: 42px;
+          display: flex;
+        }
+        
+        .footer-content-contacts-mail a {
+          color: #F1CDB3;
+          text-decoration: inherit;
+        }
+        
+        .mail {
+          margin-right: 20px;
+        }
+        
+        .mail-p {
+          color: #F1CDB3;
+          font-family: Georgia, sans-serif;
+          font-size: 20px;
+          line-height: 115%;
+          letter-spacing: 0.06em;
+          margin-top: 2px;
+        }
+        
+        .footer-content-contacts-phone {
+          margin-top: 39px;
+          display: flex;
+        }
+        
+        .phone {
+          margin-right: 20px;
+        }
+        
+        .phone-p {
+          color: #F1CDB3;
+          font-family: Georgia, sans-serif;
+          font-size: 20px;
+          line-height: 115%;
+          letter-spacing: 0.06em;
+          margin-top: 5px;
+        }
+        
+        .phone-p a {
+          color: #F1CDB3;
+          text-decoration: inherit;
+        }
+        
+        .footer-content-location {
+          width: 302px;
+        }
+        
+        .footer-content-location-p {
+          max-width: 280px;
+          color: #ffffff;
+          font-family: Georgia, sans-serif;
+          font-size: 35px;
+          line-height: 130%;
+          letter-spacing: 0.06em;
+          margin-top: 57px;
+          margin-left: 1px;
+        }
+        
+        .footer-content-contacts-boston {
+          margin-top: 33px;
+          display: flex;
+        }
+        
+        .boston {
+          margin-right: 20px;
+          margin-top: 5px;
+          max-height: 32px;
+        }
+        
+        .boston-p {
+          margin-top: px;
+          color: #F1CDB3;
+          font-family: Georgia, sans-serif;
+          font-size: 20px;
+          line-height: 115%;
+          letter-spacing: 0.06em;
+        }
+        
+        .boston-p a {
+          color: #F1CDB3;
+          text-decoration: inherit;
+        }
+        
+        .footer-content-contacts-london {
+          margin-top: 31px;
+          display: flex;
+        }
+        
+        .london {
+          margin-right: 20px;
+          max-height: 32px;
+        }
+        
+        .london-p {
+          color: #F1CDB3;
+          font-family: Georgia, sans-serif;
+          font-size: 20px;
+          line-height: 115%;
+          letter-spacing: 0.06em;
+          margin-top: 5px;
+        }
+        
+        .london-p a {
+          color: #F1CDB3;
+          text-decoration: inherit;
+        }
+        
+        .footer-puppy {
+          display: flex;
+          margin-top: 40px;
+        }
+        
+        @media (width: 768px) {
+          .footer-content {
+            display: flex;
+            justify-content: space-around;
+          }
+          .footer-puppy {
+            margin-top: 60px;
+          }
+        }
+        
+        @media (width: 320px) {
+          .header-container {
+            padding: 30px 53px 0px 10px;
+          }
+          .burger {
+            display: flex;
+            max-width: 30px;
+            max-height: 22px;
+            margin-top: 19px;
+          }
+          .cards-container {
+            margin: 40px 25px
+          }
+          .none-margin {
+            margin: 40px 25px 13px 25px
+          }
+          .navigation-button-disabled {
+            margin: 0 0 0 10px;
+          }
+          .navigation-button-active {
+            margin: 0px 10px 42px 10px;
+          }
+          .navigation-button {
+            margin: 0 10px 42px 0;
+          }
+          .footer-content {
+            padding: 0px;
+          }
+          .footer-content-contacts-p {
+            font-size: 25px;
+            line-height: 32.5px;
+            margin-top: 30px;
+            padding-left: 40px;
+            text-align: center;
+          }
+          .footer-content-contacts-mail {
+            padding-left: 34px;
+          }
+          .footer-content-contacts-phone {
+            padding-left: 40px;
+          }
+          .footer-content-location-p {
+            padding-left: 39px;
+            text-align: center;
+            margin-top: 36px;
+            font-size: 25px;
+            line-height: 32.5px;
+          }
+          .footer-content-contacts-boston {
+            margin-top: 39px;
+            padding-left: 7px;
+          }
+          .footer-content-contacts-london {
+            margin-top: 39px;
+            padding-left: 10px;
+          }
+          .pets-content-heading {
+            padding: 42px 0 0 0;
+            font-size: 25px;
+            line-height: 32.5px;
+          }
+          .footer-puppy {
+            margin-top: 37px;
+            max-width: 260px;
+            max-height: 268px;
+            margin-left: 30px;
+          }
+        }
+        
+        @media (width: 320px) {
+          .menu {
+            display: none;
+          }
+        }
